@@ -1,0 +1,9 @@
+rules:
+  - condition: "temperature_predicted > 38 and time_to_exceed < 2"
+    recommendation: "Check air conditioning unit for rack A."
+  - condition: "smoke == 1"
+    recommendation: "Immediately inspect server room for fire."
+  - condition: "rack_door == 1 and door_open_duration > 30"
+    recommendation: "Close rack door to prevent cooling loss."
+  - condition: "water_leakage == 1"
+    recommendation: "Check for water leakage near racks."

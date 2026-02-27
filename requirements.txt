@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pymongo
+pandas
+numpy
+scikit-learn
+tensorflow
+apscheduler
+pydantic-settings
+pyyaml
+python-dotenv

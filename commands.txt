@@ -1,0 +1,12 @@
+docker build -t plc-ml-api .
+
+docker run -d --name plc-ml --env-file .env -p 8000:8000 plc-ml-api
+
+
+
+docker rm -f plc-ml
+docker build -t plc-ml-api .
+docker run -d --name plc-ml --env-file .env -p 8000:8000 -v plc_models:/app/models_storage plc-ml-api
+
+// seeding:
+docker exec -it plc-ml python seed.py --days 1 --interval 10
